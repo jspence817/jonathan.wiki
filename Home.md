@@ -3,8 +3,8 @@
 [My LinkedIn profile](https://www.linkedin.com/in/jonathan-spence-a1104050/)
 
 Some writing samples:
-[Managing VM Types and Sizes for Farms and Assignments in the Horizon Universal Console](https://docs.vmware.com/en/VMware-Horizon-Cloud-Service/services/hzncloudmsazure.admin15/GUID-09784F1B-C318-4A57-AE1D-A47D476E71AF.html)
-[About Power Management and Load Balancing for Farms in Horizon Cloud](https://docs.vmware.com/en/VMware-Horizon-Cloud-Service/services/hzncloudmsazure.admin15/GUID-AD396D7E-81A6-46F2-AD88-728009E19E4E.html)
+* [Managing VM Types and Sizes for Farms and Assignments in the Horizon Universal Console](https://docs.vmware.com/en/VMware-Horizon-Cloud-Service/services/hzncloudmsazure.admin15/GUID-09784F1B-C318-4A57-AE1D-A47D476E71AF.html)
+* [About Power Management and Load Balancing for Farms in Horizon Cloud](https://docs.vmware.com/en/VMware-Horizon-Cloud-Service/services/hzncloudmsazure.admin15/GUID-AD396D7E-81A6-46F2-AD88-728009E19E4E.html)
 
 | Link | Description |
 | ----------- | ----------- |
