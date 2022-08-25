@@ -11,5 +11,5 @@ Some writing samples:
 | [Publish an Image Version](https://docs.vmware.com/en/VMware-Horizon-Cloud-Service/services/manage-images-from-cloud/GUID-34E03593-2129-4838-A376-B300E29683D2.html) | How-to topic |
 | [Introduction to the Horizon DaaS REST API](https://vdc-download.vmware.com/vmwb-repository/dcr-public/dda81362-fc04-4b86-a0c2-795157ad81d3/4e4eb2c0-d9b4-4d24-a355-25db8688757a/horizondaas-api.pdf) | Short "getting started" guide published on [VMware {code}](https://developer.vmware.com/apis/1082) site|
 
->**Note:** I don't have any recent API reference documents. The *Introduction* doc linked above was something that I spun out of an older reference document and updated with the intention of building a new programming guide. Unfortunately, the team deprioritized the API so the project did not go forward.
+>**Note:** I don't have any recent API reference documents. The *Introduction* doc linked above was the first step toward creating a new programming guide for Horizon DaaS, which unfortunately did not go forward.
 
